@@ -1,0 +1,33 @@
+/* src/main/webapp/css/style.css */
+:root
+{
+    --primary-color: #1976D2;
+    --bg-color: #f5f7fa;
+    --sidebar-bg: #2b3a4a;
+    --sidebar-text: #b8c7ce;
+    --card-bg: #ffffff;
+}
+
+body
+{
+    background-color: var(--bg-color);
+    font-family: 'Helvetica Neue', Helvetica, Arial, 'Microsoft Yahei', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.card
+{
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 2px 12px 0 rgba(0,0,0,0.1);
+    border: none;
+    margin-bottom: 20px;
+}
+
+.card-header
+{
+    background-color: #fff;
+    border-bottom: 1px solid #ebeef5;
+    font-weight: bold;
+}

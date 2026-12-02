@@ -1,0 +1,7 @@
+# 配置文件示例：复制本文件为 db.properties 并填写本机 MySQL 参数
+# db.properties 已被 .gitignore 忽略，不会提交到仓库
+
+jdbc.url=jdbc:mysql://localhost:3306/lost_and_found_db?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false
+jdbc.username=root
+jdbc.password=your_mysql_password_here
+jdbc.driver=com.mysql.cj.jdbc.Driver
